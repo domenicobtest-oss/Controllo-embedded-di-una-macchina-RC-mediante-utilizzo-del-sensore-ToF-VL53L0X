@@ -1,0 +1,7 @@
+main.c:78:7:pid	1
+main.c:93:5:main	5
+main.c:180:6:SystemClock_Config	3
+main.c:228:13:MX_I2C1_Init	2
+main.c:262:13:MX_TIM3_Init	5
+main.c:315:13:MX_GPIO_Init	1
+main.c:363:6:Error_Handler	1
